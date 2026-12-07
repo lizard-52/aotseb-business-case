@@ -1,0 +1,30 @@
+Name,Activate Function,Update Function,Flags,Float Data Description (Does not drive any data - for aesthetic purposes only),Float Data,UInt Data Description (Does not drive any data - for aesthetic purposes only),UInt Data,String Data Description (Does not drive any data - for aesthetic purposes only),String Data
+SpiderBotLeftFrontLeg,SpiderBotLegActivate,SpiderBotLegUpdate,,Shoulder Rest Angle,-0.6f,0 for left 1 for right,0,,Leg_Shoulder_A
+,,,,Shoulder Extent Angle,0.6f,0 for front 1 for back,0,,Leg_Elbow_A
+,,,,Min Elbow Angle,0.0f,,,,
+,,,,Max Elbow Angle,1.5f,,,,
+,,,,Cadence,0.4f,,,,
+,,,,SpeedFactor,0.35f,,,,
+SpiderBotLeftRearLeg,SpiderBotLegActivate,SpiderBotLegUpdate,,Shoulder Rest Angle,0.6f,0 for left 1 for right,0,,Leg_Shoulder_B
+,,,,Shoulder Extent Angle,0.6f,0 for front 1 for back,1,,Leg_Elbow_B
+,,,,Min Elbow Angle,0.0f,,,,
+,,,,Max Elbow Angle,1.5f,,,,
+,,,,Cadence,0.4f,,,,
+,,,,SpeedFactor,0.35f,,,,
+SpiderBotRightFrontLeg,SpiderBotLegActivate,SpiderBotLegUpdate,,Shoulder Rest Angle,0.6f,0 for left 1 for right,1,,Leg_Shoulder_D
+,,,,Shoulder Extent Angle,0.6f,0 for front 1 for back,0,,Leg_Elbow_D
+,,,,Min Elbow Angle,0.0f,,,,
+,,,,Max Elbow Angle,-1.5f,,,,
+,,,,Cadence,0.4f,,,,
+,,,,SpeedFactor,0.35f,,,,
+SpiderBotRightRearLeg,SpiderBotLegActivate,SpiderBotLegUpdate,,Shoulder Rest Angle,-0.6f,0 for left 1 for right,1,,Leg_Shoulder_C
+,,,,Shoulder Extent Angle,0.6f,0 for front 1 for back,1,,Leg_Elbow_C
+,,,,Min Elbow Angle,0.0f,,,,
+,,,,Max Elbow Angle,-1.5f,,,,
+,,,,Cadence,0.4f,,,,
+,,,,SpeedFactor,0.35f,,,,
+ClutchOfEggs_Death,SpawnUnitActivate,,,,,Spawn Count,5,Unit Template,SS_1_ClutchOfEggsBaby
+HeartOfThePhoenix_Death,SpawnUnitActivate,,,,,Spawn Count,1,Unit Template,SS_4_HeartOfThePhoenixEgg
+HOTP_Egg_ReincarnationAbility,ReincarnationActivate,ReincarnationUpdate,,Time until egg hatches (seconds),30,Spawn Count,1,Unit Template (the unit I turn into upon death),SS_4_HeartOfThePhoenix
+,,,,Percent health on spawn,1.0f,,,,
+,,,,Percent shields on spawn,0.15f,,,,

@@ -1,0 +1,17 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+LeonidasTargeting,,,,,,,,-113,60,-4.2,0,0
+LeonidasCannon_Bench,,,,,,15,,-113,60,-4.2,0,0
+LeonidasGun_Bench,Large_Turret000,,,,,,,,,,,0
+LeonidasGun_Bench,Large_Turret001,,,,,,,,,,,0
+LeonidasGun_Bench,Large_Turret002,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret000,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret001,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret002,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret003,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret004,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret005,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret006,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret007,,,,,,,,,,,0
+LeonidasAutocannon_Bench,Small_Turret008,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0
+CosmeticAnimation,Floating_Pieces,,,,,,,,,,,

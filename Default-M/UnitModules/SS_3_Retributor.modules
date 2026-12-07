@@ -1,0 +1,14 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+RetributorTargeting,,,,,,,,,,,0,0
+Primary Particle Beam Cannon,,,,,,,,16,143,-20.5,0,0
+Primary Particle Beam Cannon,,,,,,,,-15,143,-20.5,0,0
+Primary Particle Beam Cannon,,,,,,,,1,150,-20,0,0
+Primary Particle Beam Cannon,,,,,,,,1,145,-31.5,0,0
+Plasma Cannon,SideGun01,,,,,,,,,,,0
+Plasma Cannon,SideGun02,,,,,,,,,,,0
+Plasma Cannon,SideGun03,,,,,,,,,,,0
+Plasma Cannon,SideGun04,,,,,,,,,,,0
+Plasma Cannon,SideGun05,,,,,,,,,,,0
+Plasma Cannon,SideGun06,,,,,,,,,,,0
+Havok,,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0

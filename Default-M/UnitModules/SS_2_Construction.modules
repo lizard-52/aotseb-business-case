@@ -1,0 +1,6 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+SS_Constructor_Constructor,,,,,,,,,,,0,0
+EngineerSteering,,,,,,,,,,,0,0
+EngineerBuildRay,,,,,,,,0,20,0,0,0
+SSEngineerHealRay,,,,50,,,,,,,0,0
+CaptureBeamLR,,,,,,,,,,,0,0

@@ -1,0 +1,20 @@
+ModuleName, YawNodeName, PitchNodeName, FiringOffsetX, FiringOffsetY, FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+SS_Seed_Constructor,,,,,,,,,,,0,0
+SS_Seed_Resource,,,,,,,,,,,0,0
+SubstrateSeedSecondaryGun,Gun01,,,,,,,,,,0,0
+SubstrateSeedSecondaryGun,Gun02,,,,,,,,,,0,0
+SubstrateSeedMainGun,MainGun,,,,,,,,,,0,0
+CallSensorDrone,,,,,,120,,,,,0,0
+CallDroneSwarm,,,,,,,,,,,0,0
+CallAvatar,,,,,,,,,,,0,0
+KillOrbital,,,,,,,,,,,0,0
+AreaShieldRegen,,,,,,,,,,,0,0
+DetonateOrbital,,,,,,,,,,,0,0
+OverchargeOrbital,,,,,,,,,,,0,0
+BoostOrbital,,,,,,,,,,,0,0
+CallSaboteur,,,,,,,,,,,0,0
+CallSerpentineTurret,,,,,,,,,,,0,0
+CallOrbitalJam,,,,,,,,,,,0,0
+SS_CallNanoMeshArmor,,,,,,,,,,,0,0
+SS_CallNanoTransport,,,,,,,,,,,0,0
+SS_Nexus_Plasma_Torpedo,MainGun,,,,,,,,,,0,0

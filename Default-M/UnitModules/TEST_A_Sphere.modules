@@ -1,0 +1,4 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+OmniTargetTestSphere,,,,,,,,,,,0,0
+Pan Laser Pulse Cannon,,,,,,,,0,0,-10,0,0
+Pan Tracking Laser,,,,,,,,0,0,-10,0,0

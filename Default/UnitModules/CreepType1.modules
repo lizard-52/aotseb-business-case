@@ -1,0 +1,4 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+Creep1TargetModule,,,,,,,,,,,0,0
+Creep1Weapon,AutoGun01,,,,,,,,,,4,0
+Creep1Weapon,AutoGun02,,,,,,,,,,4,0

@@ -1,0 +1,3 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+MasochistTarget,,,,,,,,,,,0,0
+MasochistCannon_Bench,,,,,,,,,,,0,0

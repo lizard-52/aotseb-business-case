@@ -1,0 +1,12 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+ClutchOfEggsTarget,,,,,,,,,,,0,0
+ClutchOfEggsWeapon,,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0
+SpiderBotLeftFrontLeg,,,,,,,,,,,,
+SpiderBotLeftRearLeg,,,,,,,,,,,,
+SpiderBotRightFrontLeg,,,,,,,,,,,,
+SpiderBotRightRearLeg,,,,,,,,,,,,
+ClutchOfEggs_Death,,,,,,,,,,,,
+ClutchOfEggs_Death,,,,,,,,,,,,
+ClutchOfEggs_Death,,,,,,,,,,,,
+ClutchOfEggs_Death,,,,,,,,,,,,

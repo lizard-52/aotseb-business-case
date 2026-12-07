@@ -1,0 +1,14 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+OmniTargetPrometheus,,,,,,,,,,,0,0
+Quad Pulse Cannon,MainTurret,,,,,,,,,,0,0
+Prometheus Plasma Cannon,MediumTurret01,,,,,,,,,,0,0
+Prometheus Plasma Cannon,MediumTurret02,,,,,,,,,,0,0
+Prometheus Plasma Cannon,MediumTurret03,,,,,,,,,,0,0
+Prometheus Heavy Autocannon,AutoTurret01,,,,,,,,,,0,0
+Prometheus Heavy Autocannon,AutoTurret02,,,,,,,,,,0,0
+Prometheus Heavy Autocannon,AutoTurret03,,,,,,,,,,0,0
+Prometheus Heavy Autocannon,AutoTurret04,,,,,,,,,,0,0
+CaptureBeam,,,,,,,,,,,0,0
+Quad Pulse Cannon Overloaded,MainTurret,,,,,,,,,,0,0
+Draining Beam,Well_Left,,,,,,,,,,0,0
+Draining Beam,Well_Right,,,,,,,,,,0,0

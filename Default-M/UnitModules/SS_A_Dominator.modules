@@ -1,0 +1,4 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+DominatorTarget,,,,,,,,,,,0,0
+Strafomatic Mk5,AutoGun,,,,,,,,,,,0
+Plasma_Torpedo,,,,,,,,0,0,0,0,0

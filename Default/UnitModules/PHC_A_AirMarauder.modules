@@ -1,0 +1,3 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+Air Marauder Steering Module,,,,,,,,,,,,
+RipperCannon,Turret,,,,,,,,,0,0,

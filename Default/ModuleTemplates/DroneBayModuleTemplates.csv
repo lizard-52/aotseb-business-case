@@ -1,0 +1,14 @@
+Internal Name,Build List File Name, ActivateFunction, UpdateFunction, Flags, ConstructionLevel, ConstructionSpeed, Initial cooldown (in secs),Cooldown (in secs),Name,Description,Icon
+PHC_DroneBay,PHC_DroneBay.csv,DroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,1,DroneBay_Name,DroneBay_Desc,20
+PHC_RepairDroneBay,PHC_RepairDroneBay.csv,DroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,5,RepairDroneBay_Name,RepairDroneBay_Desc,20
+RelayCreeps,RelayCreeps.csv,ProgressiveCreepsActivate,ProgressiveCreepsUpdate,Tier1,1,1,60,30,DroneBay_Name,DroneBay_Desc,20
+CGCreeps,CGCreeps.csv,ProgressiveCreepsActivate,ProgressiveCreepsUpdate,Tier1,1,1,10,20,DroneBay_Name,DroneBay_Desc,20
+SS_2_DroneHive,SS_2_DroneHive.csv,DroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,4,DroneBay_Name,DroneBay_Desc,21
+SS_2_DroneHive2,SS_2_DroneHive2.csv,DroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,4,DroneBay_Name,DroneBay_Desc,20
+PHC_3_Hyperion_Assault_Drone_Bay,PHC_3_Hyperion.csv,StartInactiveDroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,4,OffensiveDroneBay_Name,OffensiveDroneBay_Desc,20
+PHC_3_Hyperion_Heal_Drone_Bay,PHC_3_Hyperion_Heal.csv,StartInactiveDroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,4,HealDroneBay_Name,HealDroneBay_Desc,11
+SS_3_Overmind_Additional_Drone_Squadron,SS_3_Overmind.csv,StartInactiveDroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,2,DroneBay4_Name,DroneBay4_Desc,20
+SS_3_Overmind_DroneBay,SS_3_Overmind.csv,DroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,2,DroneBay3_Name,DroneBay3_Desc,21
+SS_3_Overmind_AADroneBay,SS_3_OvermindAA.csv,DroneBayActivate,DroneBayUpdate,,1,1,0,0.5,DroneBay3_Name,DroneBay3_Desc,21
+SS_4_Substrate_Queen_DroneBay,SS_4_QueenDroneBay.csv,DroneBayActivate,DroneBayUpdate,ShowModule,1,1,0,0.25,DroneBay3_Name,DroneBay3_Desc,21
+SS_4_Substrate_Queen_Frigatebay,SS_4_QueenFrigateBay.csv,NestDroneBayActivate,NestDroneBayUpdate,ShowModule,1,1,0,0.2,DroneBay_Name,DroneBay_Desc,20

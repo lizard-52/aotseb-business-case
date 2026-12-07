@@ -1,0 +1,15 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+Herc Targetting Module,,,,,,,,,,,0,0
+Hyperion Laser Pulse Cannon,MainTurret01,,,,,,,,,,0,0
+Hyperion Laser Pulse Cannon,MainTurret02,,,,,,,,,,0,0
+Hyperion Autocannon,AutoTurret01,,,,,,,,,,0,0
+Hyperion Autocannon,AutoTurret02,,,,,,,,,,0,0
+Hyperion Autocannon,AutoTurret03,,,,,,,,,,0,0
+Hyperion Autocannon,AutoTurret04,,,,,,,,,,0,0
+Hyperion Autocannon,AutoTurret05,,,,,,,,,,0,0
+Hyperion Autocannon,AutoTurret06,,,,,,,,,,0,0
+Hyperion Autocannon,AutoTurret07,,,,,,,,,,0,0
+Hyperion Autocannon,AutoTurret08,,,,,,,,,,0,0
+CaptureBeam,,,,,,,,,,,0,0
+PHC_3_Hyperion_Heal_Drone_Bay,,,,,,,,,,50,0,0
+PHC_3_Hyperion_Assault_Drone_Bay,,,,,,,,,,50,0,0

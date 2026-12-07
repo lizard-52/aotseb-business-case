@@ -1,0 +1,6 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+AvengerTargeting,,,,,,,,,,,0,0
+Mayhem Cannon,MainGun,,,,,,,,,,,0
+AvengerHose,AutoTurret01,,,,,,,,,,,0
+AvengerHose,AutoTurret02,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0

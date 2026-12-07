@@ -1,0 +1,20 @@
+Template Name, Template Type, Exclude
+PHC_MetalExtractor,Building,0
+PHC_RadioactivesExtractor,Building,0
+PHC_OrbitalCommand,Building,0
+PHC_EnergyProjector,Building,0
+PHC_WeaponsLab,Building,0
+PHC_PowerRegulator,Building,0
+PHC_Factory,Building,0
+PHC_DreadLaunch,Building,0
+PHC_SkyFactory,Building,0
+PHC_AdvSkyFactory,Building,0
+PHC_OrbitalFabricator,Building,0
+PHC_QuantumRelay,Building,0
+PHC_Sensor,Building,0
+PHC_Smarties,Building,0
+PHC_RepairBay,Building,0
+PHC_Falcon,Building,0
+PHC_OrbitalNullifier,Building,0
+PHC_Sentinel,Building,0
+PHC_DroneBay,Building,0

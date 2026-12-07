@@ -1,0 +1,2 @@
+Name,Flags,Cooldown (secs),Firing Duration (secs),Stat Buffed (int),Amount,Buff Duration (seconds)
+Generic Buff,0,0.016,0,-1,1,1

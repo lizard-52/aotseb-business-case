@@ -1,0 +1,3 @@
+ModuleName, YawNodeName, PitchNodeName, FiringOffsetX, FiringOffsetY, FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+StasisHammerWeapon,Turret,,,,,,,,,,0,0
+Upgrade_Constructor,,,,,,,,,,,0,0

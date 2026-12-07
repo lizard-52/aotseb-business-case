@@ -1,0 +1,24 @@
+Name,Build List File Name, ActivateFunction, UpdateFunction, Flags, ConstructionLevel, ConstructionSpeed, RepairValue, MaxRange
+PHC_SkyFactory_Constructor,PHC_SkyFactory_Constructor.csv,ConstructActivate,ConstructUpdate,TierA1,2,1,0,0
+PHC_AdvSkyFactory_Constructor,PHC_AdvSkyFactory_Constructor.csv,ConstructActivate,ConstructUpdate,TierA2,2,1,0,0
+PHC_DreadLaunch_Constructor,PHC_DreadLaunch_Constructor.csv,ConstructActivate,ConstructUpdate,Tier3,2,1,0,0
+PHC_Engineer_Constructor,PHC_Engineer_Constructor.csv,ConstructActivate,ConstructUpdate,Building,2,1,0,0
+PHC_Factory_Constructor,PHC_Factory_Constructor.csv,ConstructActivate,ConstructUpdate,Tier1,2,1,0,0
+PHC_Armory_Constructor,PHC_Armory_Constructor.csv,ConstructActivate,ConstructUpdate,Tier2,2,1,0,0
+PHC_T2_Constructor,PHC_T2_Constructor.csv,ConstructActivate,ConstructUpdate,,2,1,0,0
+PHC_T3_Constructor,PHC_T3_Constructor.csv,ConstructActivate,ConstructUpdate,,2,1,0,0
+PHC_Seed_Constructor,PHC_Seed_Constructor.csv,ConstructActivate,ConstructUpdate,Tier1,2,1,0,0
+PHC_OrbitalFabricator_Constructor,PHC_OrbitalFabricator_Constructor.csv,ConstructActivate,ConstructUpdate,,2,1,0,0
+SS_Assembly_Constructor,SS_Assembly_Constructor.csv,ConstructActivate,ConstructUpdate,Tier1,2,1,0,0
+SS_Assembly_Assimilator,SS_Assembly_Assimilator.csv,ConstructActivate,ConstructUpdate,,2,1,0,0
+SS_AuxiliaryAssembly_Constructor,SS_AuxiliaryAssembly_Constructor.csv,ConstructActivate,ConstructUpdate,Tier1,2,1,0,0
+SS_Advanced_Assembly_Constructor,SS_Advanced_Assembly_Constructor.csv,ConstructActivate,ConstructUpdate,Tier3,2,1,0,0
+SS_Aviary_Constructor,SS_Aviary_Constructor.csv,ConstructActivate,ConstructUpdate,TierA2,2,1,0,0
+SS_Constructor_Constructor,SS_Constructor_Constructor.csv,ConstructActivate,ConstructUpdate,Building,2,1,0,0
+SS_Avatar_Constructor,SS_Avatar_Constructor.csv,ConstructActivate,ConstructUpdate,Building,2,1,0,0
+SS_T2_Constructor,SS_T2_Constructor.csv,ActivateConstructionModuleWithWeaponsLab,ConstructUpdate,,2,1,0,0
+SS_Seed_Constructor,SS_Seed_Constructor.csv,ConstructActivate,ConstructUpdate,Tier1,2,1,0,0
+SS_Gateway_Constructor,SS_Gateway_Constructor.csv,ConstructActivate,ConstructUpdate,,2,1,0,0
+Generator_Constructor,Generator_Constructor.csv,ConstructActivate,ConstructUpdate,Building,2,1,0,0
+Upgrade_Constructor,Upgrade_Constructor.csv,ConstructActivate,ConstructUpdate,Upgrade,2,1,0,0
+PHC_Sapper_Constructor,PHC_Sapper_Constructor.csv,ConstructActivate,ConstructUpdate,Building,2,1,0,0

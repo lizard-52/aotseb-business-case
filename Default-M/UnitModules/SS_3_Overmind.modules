@@ -1,0 +1,14 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+Controller Targetting Module,,,,,,,,0,0,0,0,0
+Overmind Plasma Bolts,Gun_side_turret_R001,,,,,,,,,,,0
+Overmind Plasma Bolts,Gun_side_turret_R002,,,,,,,,,,,0
+Overmind Plasma Bolts,Gun_side_turret_L001,,,,,,,,,,,0
+Overmind Plasma Bolts,Gun_side_turret_L002,,,,,,,,,,,0
+SS_3_Overmind_DroneBay,,,,,,,,,,,,0
+SS_3_Overmind_DroneBay,,,,,,,,,,,,0
+SS_3_Overmind_DroneBay,,,,,,,,,,,,0
+SS_3_Overmind_AADroneBay,,,,,,,,,,,,0
+SS_3_Overmind_Additional_Drone_Squadron,,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0
+Shield Projector,,,,,,,,,,,0,0
+Static Charge,,,,,,,,,,,0,0

@@ -1,0 +1,9 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+MobileNullifierTarget,,,,,,,,,,,0,0
+CaptureBeam,,,,,,,,,,,0,0
+MobileNullifier,,,,,,,,,,,0,0
+SSNullifierCannon,Gun01,,,,,,,,,,0,0
+SSNullifierCannon,Gun02,,,,,,,,,,,
+SSNullifierRearCannon,Gun03,,,,,,,,,,,
+SSNullifierRearCannon,Gun04,,,,,,,,,,,
+CosmeticAnimation,Generator,,,,,,,,,,,

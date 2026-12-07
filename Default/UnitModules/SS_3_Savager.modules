@@ -1,0 +1,11 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+SavagerTargeting,,,,,,,,,,,,0
+Ion Cannon,AutoTurret01,,,,,,,,,,,0
+Ion Cannon,AutoTurret02,,,,,,,,,,,0
+Ion Cannon,AutoTurret03,,,,,,,,,,,0
+Ion Cannon,AutoTurret04,,,,,,,,,,,0
+Polaron Beam,Eyeball01,,,,,,,,,,,0
+Polaron Beam,Eyeball02,,,,,,,,,,,0
+WMC,,,,,,,,,20,-10,,0
+CaptureBeam,,,,,,,,,,,0,0
+Executor,,,,,,,,,20,-10,,0

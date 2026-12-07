@@ -1,0 +1,4 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+Sentry Rail Cannon,Gun,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0
+OmniTargetSentry,,,,,,,,,,,0,0

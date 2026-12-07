@@ -1,0 +1,6 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+AthenaTarget,,,,,,,,19.2,0,0,0,0
+Athena Inner_Bench,,,,,,,,6.5,24.5,-0.8,0,0
+Athena Middle_Bench,,,,,,,,24.9,15.2,-3.2,0,0
+Athena Outer_Bench,,,,,,,,36.5,5.3,-3.04,0,0
+CaptureBeam,,,,,,,,,,,0,0

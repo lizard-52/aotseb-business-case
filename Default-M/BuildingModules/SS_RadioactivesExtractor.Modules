@@ -1,0 +1,2 @@
+ModuleName, YawNodeName, PitchNodeName, FiringOffsetX, FiringOffsetY, FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+SS_RadioactivesExtractor,,,,,,,,,,,0,0

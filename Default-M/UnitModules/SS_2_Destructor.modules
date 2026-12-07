@@ -1,0 +1,11 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+DestructorTargeting,,,,,,,,,,,0,0
+Plasma Rain Launcher,Eyeball01,,,,,,,,,,,0
+Plasma Rain Launcher,Eyeball02,,,,,,,,,,,0
+Plasma Rain Launcher,Eyeball03,,,,,,,,,,,0
+Plasma Rain Launcher,Eyeball04,,,,,,,,,,,0
+Plasma Rain Launcher,Eyeball05,,,,,,,,,,,0
+Plasma Rain Launcher,Eyeball06,,,,,,,,,,,0
+Destructor Plasma Cannon,AutoTurret01,,,,,,,,,,,0
+Destructor Plasma Cannon,AutoTurret02,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0

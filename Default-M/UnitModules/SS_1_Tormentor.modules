@@ -1,0 +1,4 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+TormentorTarget,,,,,,,,,,,0,0
+CaptureBeam,,,,,,,,,,,0,0
+TormentorWeapon,Turret,,,,,,,,,0,0,0

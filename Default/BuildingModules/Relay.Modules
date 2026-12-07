@@ -1,0 +1,4 @@
+ModuleName, YawNodeName, PitchNodeName, FiringOffsetX, FiringOffsetY, FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+RelayModule,,,,,,,,,,,0,0
+RelayResources,,,,,,,,,,,0,0
+RelayCreeps,,,,,,,,0,100,15,0,0

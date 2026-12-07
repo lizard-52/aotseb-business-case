@@ -1,0 +1,20 @@
+Name, ActivateFunction, UpdateFunction, Flags,Metal,Data, MetalPerSecond, MetalCapacity, DataPerSecond, DataCapacity,Quanta,QuantaPerSecond, Logistics,Power, VictoryPointsPerSecond, VictoryPoints
+PHC_Power,ResourceActivate,,0,0,0,0,0,0,0,0,0,0,0,0,0
+PHC_Seed_Resource,SeedResourceActivate,ResourceUpdate,0,400,0,2,1500,0,1500,115,0,100,1000,0,0
+PHC_RadioactivesExtractor,PoweredResourceActivate,PoweredResourceUpdate,0,0,0,0,0,1.75,0,0,0,0,0,0,0
+Research,ResourceActivate,,0,0,0,0,0,0,0,0,0.25,0,0,0,0
+OverchargedResearch,ResourceActivate,,0,0,0,0,0,0,0,0,2,0,0,0,0
+SS_QuantumArchive,ResourceActivate,,0,0,0,0,0,0,0,0,0,0,0,0,0
+SS_MetalExtractor,PoweredResourceActivate,PoweredResourceUpdate,0,0,0,1.75,0,0,0,0,0,0,0,0,0
+SS_Seed_Resource,SeedResourceActivate,ResourceUpdate,0,400,0,2,500,0,500,115,0,100,1000,0,0
+ComputroniumGenerator,ComputroniumActivate,ComputroniumUpdate,0,0,0,0,0,0,0,0,0,0,0,0.5,0
+ComputroniumGeneratorResources,MutableOwnerResourceActivate,MutableOwnerResourceUpdate,0,0,0,0,0,0,0,0,0,0,10,0,0
+PHC_OptimizerResources,ResourceActivate,MutableOwnerResourceUpdate,0,0,0,0,0,0,0,0,0,0,0,0.5,0
+PHC_BasicMetalExtractor,PoweredResourceActivate,PoweredResourceUpdate,0,0,0,1.75,0,0,0,0,0,0,0,0,0
+RelayModule,RelayActivate,RelayUpdate,0,0,0,0,0,0,0,0,0,0,0,0,0
+RelayResources,MutableOwnerResourceActivate,MutableOwnerResourceUpdate,0,0,0,0,0,0,0,0,0,0,10,0,0
+CapturableMetalExtractor,PoweredMutableOwnerResourceActivate,PoweredMutableOwnerResourceUpdate,0,0,0,0.25,0,0,0,0,0,0,0,0,0
+CapturableRadioactivesExtractor,PoweredMutableOwnerResourceActivate,PoweredMutableOwnerResourceUpdate,0,0,0,0,0,0.25,0,0,0,0,0,0,0
+SS_RadioactivesExtractor,PoweredResourceActivate,PoweredResourceUpdate,0,0,0,0,0,1.75,0,0,0,0,0,0,0
+AmplifierResources,AmplifierActivate,,0,0,0,0,0,0,0,0,0,0,0,0,0
+PHC_BetterMetalExtractor,PoweredResourceActivate,PoweredResourceUpdate,0,0,0,3,0,0,0,0,0,0,0,0,0

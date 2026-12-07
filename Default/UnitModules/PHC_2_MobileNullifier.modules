@@ -1,0 +1,11 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+MobileNullifierTarget,,,,,,,,,,,0,0
+MobileNullifier,,,,,,,,,,,0,0
+CaptureBeam,,,,,,,,,,,0,0
+PHCMobileNullifierTurret,Turret1,,,,,,,,,,,
+PHCMobileNullifierTurret,Turret2,,,,,,,,,,,
+PHCMobileNullifierTurret,Turret3,,,,,,,,,,,
+PHCMobileNullifierTurret,Turret4,,,,,,,,,,,
+PHCMobileNullifierTurret,Turret5,,,,,,,,,,,
+PHCMobileNullifierTurret,Turret6,,,,,,,,,,,
+PHCMobileNullifierTurret,Turret7,,,,,,,,,,,

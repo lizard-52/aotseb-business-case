@@ -1,0 +1,17 @@
+Template Name, Template Type, Exclude
+PHC_MetalExtractor,Building,0
+PHC_RadioactivesExtractor,Building,0
+PHC_QuantumRelay,Building,0
+PHC_Refinery,Building,0
+PHC_Sensor,Building,0
+PHC_Smarties,Building,0
+PHC_RepairBay,Building,0
+PHC_Falcon,Building,0
+PHC_OrbitalNullifier,Building,0
+PHC_Sentinel,Building,0
+PHC_DroneBay,Building,0
+PHC_SapperBarragerTurret,Building,0
+PHC_SapperArtilleryPost,Building,0
+PHC_SapperOblivionTurret,Building,0
+PHC_SapperEliminatorTurret,Building,0
+PHC_SapperFalcon,Building,0

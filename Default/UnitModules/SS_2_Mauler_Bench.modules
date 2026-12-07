@@ -1,0 +1,6 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+MaulerTargeting,,,,,,,,,,,,0
+Hyena Laser Cutting Array_Bench,Main_Turret,,,,,,,,,,,0
+Mauler Plasma Cannon_Bench,Side_Turret_L,,,,,,,,,,,0
+Mauler Plasma Cannon_Bench,Side_Turret_R,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0

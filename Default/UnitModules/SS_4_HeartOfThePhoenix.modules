@@ -1,0 +1,17 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ,CooldownAdjustment,FiringGroupID,FixedPositionX,FixedPositionY,FixedPositionZ,IconIndex,FiringArc
+HeartOfThePhoenixTarget,,,,,,,,,,,,0
+CaptureBeam,,,,,,,,,,,0,0
+PhoenixHavok,,,,,,,,0,0,0,0,0
+StaticChargePhoenix,,,,,,,,0,0,100,0,0
+PhoenixDeathBlossom5,,,,,,,,0,0,100,0,0
+PhoenixDeathBlossom3,,,,,,,,0,0,90,0,0
+PhoenixDeathBlossom2,,,,,,,,0,0,110,0,0
+Animation_HeartOfThePhoenix_Spinner_1,Turret1,,,,,,,,,,,
+Animation_HeartOfThePhoenix_Spinner_2,Turret2,,,,,,,,,,,
+Animation_HeartOfThePhoenix_Spinner_3,Turret3,,,,,,,,,,,
+Animation_HeartOfThePhoenix_Spinner_4,Turret4,,,,,,,,,,,
+Animation_HeartOfThePhoenix_Spinner_5,Turret5,,,,,,,,,,,
+Animation_HeartOfThePhoenix_Spinner_6,Turret6,,,,,,,,,,,
+Animation_HeartOfThePhoenix_Spinner_7,Turret7,,,,,,,,,,,
+HeartOfThePhoenix_Death,,,,,,,,0,0,0,0,0
+

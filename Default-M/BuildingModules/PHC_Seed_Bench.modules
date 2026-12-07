@@ -1,0 +1,21 @@
+ModuleName, YawNodeName, PitchNodeName, FiringOffsetX, FiringOffsetY, FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ, IconIndex, FiringArc
+PHC_Seed_Constructor,,,,,,,,,,,0,0
+PHC_Seed_Resource,,,,,,,,,,,0,0
+Annihilator Cannon Bench,Gun01,,,,,,,,,,0,0
+Annihilator Cannon Bench,Gun02,,,,,,,,,,0,0
+Penetrating Bolt,Tower,,,,,,,,,,0,0
+ScanProjector,,,,,,120,,,,,0,0
+CallEngineer,,,,,,,,,,,0,0
+Incursion,,,,,,,,,,,0,0
+CallProbe,,,,,,,,,,,0,0
+AreaHeal,,,,,,,,,,,0,0
+PlasmaStorm,,,,,,,,,,,0,0
+OrbitalStrike,,,,,,,,,,,0,0
+CallCarvingTurret,,,,,,,,,,,0,0
+AmplifyOrbital,,,,,,,,,,,0,0
+RushOrbital,,,,,,,,,,,0,0
+EMPPulse,,,,,,,,,,,0,0
+CallEmergencyTurret,,,,,,,,,,,0,0
+CallOrbitalJam,,,,,,,,,,,0,0
+PHC_CallNanoMeshArmor,,,,,,,,,,,0,0
+CallSapper,,,,,,,,,,,0,0

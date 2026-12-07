@@ -1,0 +1,6 @@
+ModuleName,YawNodeName(or Left Tread),PitchNodeName(or Right Tread) ,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+SpiderBotTarget,,,,,,,,,,,0,0
+SpiderBotLeftFrontLeg,,,,,,,,,,,,
+SpiderBotLeftRearLeg,,,,,,,,,,,,
+SpiderBotRightFrontLeg,,,,,,,,,,,,
+SpiderBotRightRearLeg,,,,,,,,,,,,

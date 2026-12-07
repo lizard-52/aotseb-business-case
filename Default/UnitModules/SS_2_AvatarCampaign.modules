@@ -1,0 +1,12 @@
+ModuleName,YawNodeName,PitchNodeName,FiringOffsetX,FiringOffsetY,FiringOffsetZ, CooldownAdjustment, FiringGroupID, FixedPositionX, FixedPositionY, FixedPositionZ,IconIndex, FiringArc
+SS_Avatar_Constructor,,,,,,,,,,,0,0
+AvatarTarget,,,,,,,,,,,0,0
+AvatarWeapon,,,,,,,,,,2,0,0
+EngineerBuildRay,,,,,,,,,,,0,0
+Engineer Heal Ray,,,,,,,,,,,0,0
+CaptureBeam,,,,,,,,,,,0,0
+CosmeticAnimation,WingsOuter,,,,,,,,,,,
+CosmeticAnimation,WingsInner,,,,,,,,,,,
+CosmeticAnimation,RingOuter,,,,,,,,,,,
+CosmeticAnimation,RingInner,,,,,,,,,,,
+CosmeticAnimation,Arch,,,,,,,,,,,
