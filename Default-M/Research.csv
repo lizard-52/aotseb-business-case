@@ -1,0 +1,10 @@
+Name,Description,Icon Index,Base Cost,Increment Cost,Completion Function,ToolTip Function,Base Data,Increment Data
+PHC_Tech_MetalStore,PHC_Tech_MetalStoreDesc,0,25,0.25,PHCMetalStoreCompleted,PHCMetalStoreToolTip,250,0.25
+PHC_Tech_DataStore,PHC_Tech_DataStoreDesc,1,25,0.25,PHCDataStoreCompleted,PHCDataStoreToolTip,250,0.25
+PHC_Tech_UnitWeapons,PHC_Tech_UnitWeaponsDesc,2,100,0.25,PHCUnitWeaponsCompleted,PHCUnitWeaponsToolTip,1,0.125
+PHC_Tech_UnitArmor,PHC_Tech_UnitArmorDesc,3,100,0.25,PHCUnitArmorCompleted,PHCUnitArmorToolTip,1,0.125
+PHC_Tech_Sensors,PHC_Tech_SensorsDesc,4,75,0.25,PHCSensorsCompleted,PHCSensorsToolTip,1,0.125
+PHC_Tech_Logistics,PHC_Tech_LogisticsDesc,5,50,0.25,PHCLogisticsCompleted,PHCLogisticsToolTip,100,0.1
+PHC_Tech_Factories,PHC_Tech_FactoriesDesc,6,1000000000,0.25,PHCFactoriesCompleted,PHCFactoriesToolTip,100,0.25
+PHC_Tech_BuildingArmor,PHC_Tech_BuildingArmorDesc,7,75,0.25,PHCBuildingArmorCompleted,PHCBuildingArmorToolTip,1,0.125
+PHC_Tech_NexusHealth,PHC_Tech_NexusHealthDesc,8,500,0.25,PHCNexusHealthCompleted,PHCNexusHealthToolTip,1,1

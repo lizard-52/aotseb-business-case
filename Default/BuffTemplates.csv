@@ -1,0 +1,22 @@
+Buff ID,Icon Index,Base Value,Power Value,Description
+Energy Capacity,14,0.25,1,Energy Capacity_Desc
+Energy,14,0.25,1,Energy_Desc
+Damage,4,0.25,1,Damage_Desc
+Speed,2,0.2,0.75,Speed_Desc
+Rate Of Fire,3,0.1,1,Rate Of Fire_Desc
+HP,5,0.25,0.8,HP_Desc
+Range,1,0.1,1,Range_Desc
+Stun,8,0.002,1,Stun_Desc
+Heal,7,0.00125,1,Heal_Desc
+Structural Damage,6,0.25,1,Structural Damage_Desc
+ArmorPiercing_Rounds,14,8,1,ArmorPiercing_Rounds_Desc
+Stun2,8,0.002,1,Stun_Desc
+Speed_OverloadEngines,14,0.2,1,Speed_OverloadEngines_Desc
+Cooldown_Annihilate,14,-0.25,1,Cooldown_Annihilate_Desc
+Range2,1,0.1,1,Range2_Desc
+T3Damage_Precision,14,0.2,1,T3Damage_Precision_Desc
+RateOfFire_TargetingComp,14,0.25,1,RateOfFire_TargetingComp_Desc
+Damage_EnergyTransfer,14,0.1,1,Damage_EnergyTransfer_Desc
+Speed_InertialDamp,14,0.2,1,Speed_InertialDamp_Desc
+HP2,5,0.15,1,HP2_Desc
+NanoTransport,5,1,1,NanoTransport_Desc

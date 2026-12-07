@@ -1,0 +1,64 @@
+Name,Spawn Point,Waypoint Path,Gameplay unit,Formation template Number,Initial number of units to spawn,Max number of units to spawn
+Wing,NewSpawnAF,BasicRoute,FighterA1,4,1,58
+Wedge,NewSpawnBF,ReverseRoute,FighterB1,5,1,66
+Big Swarm,NewSpawnAF,BasicRoute,FighterA1,0,1,104
+CarrierA1,NewSpawnA,NewCapRouteA,CarrierA1,3,1,1
+CarrierB1,NewSpawnB,NewCapRouteB,CarrierB1,3,1,1
+CarrierA1Reinforcements,NewSpawnA,NewCapRouteA,CarrierA1,3,1,1
+CarrierB1Reinforcements,NewSpawnB,NewCapRouteB,CarrierB1,3,1,1
+Stress00,Stress 00,StressRoute00,FighterA1,4,1,58
+Stress01,Stress 01,StressRoute01,FighterB1,5,1,66
+Stress02,Stress 02,StressRoute02,FighterB1,5,1,66
+Stress03,Stress 03,StressRoute03,FighterA1,4,1,58
+Stress10,Stress 10,StressRoute10,FighterA1,4,1,58
+Stress11,Stress 11,StressRoute11,FighterB1,5,1,66
+Stress12,Stress 12,StressRoute12,FighterB1,5,1,66
+Stress13,Stress 13,StressRoute13,FighterA1,4,1,58
+Just1A1,Origin,BasicRoute,FighterA1,3,1,1
+Stress CarrierA1,Stress Spawn A1,NewCapRouteA,CarrierA1,3,1,1
+Stress CarrierB1,Stress Spawn B1,NewCapRouteB,CarrierB1,3,1,1
+BomberB1,NewSpawnBF,ReverseRoute,BomberB1,7,1,21
+StressBomberB1,Stress 12,StressRoute12,BomberB1,7,1,21
+Bench CarrierA1-0,Bench CarrierA1-0 Spawn,NewCapRouteA,CarrierA1,3,1,1
+Bench CarrierA1-1,Bench CarrierA1-1 Spawn,NewCapRouteA,CarrierA1,3,1,1
+Bench CarrierB1-0,Bench CarrierB1-0 Spawn,NewCapRouteB,CarrierB1,3,1,1
+Bench CarrierB1-1,Bench CarrierB1-1 Spawn,NewCapRouteB,CarrierB1,3,1,1
+Bench BomberA1-0,Bench BomberA1-0 Spawn,NewCapRouteA,BomberA1,10,1,8
+Bench BomberA1-1,Bench BomberA1-1 Spawn,NewCapRouteA,BomberA1,10,1,8
+Bench BomberB1-0,Bench BomberB1-0 Spawn,NewCapRouteB,BomberB1,7,1,21
+Bench BomberB1-1,Bench BomberB1-1 Spawn,NewCapRouteB,BomberB1,7,1,21
+Bench FighterA1-0-0,Bench FighterA1-0-0 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-1-0,Bench FighterA1-1-0 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-2-0,Bench FighterA1-2-0 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-3-0,Bench FighterA1-3-0 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-4-0,Bench FighterA1-4-0 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-5-0,Bench FighterA1-5-0 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-6-0,Bench FighterA1-6-0 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-7-0,Bench FighterA1-7-0 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-0-1,Bench FighterA1-0-1 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-1-1,Bench FighterA1-1-1 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-2-1,Bench FighterA1-2-1 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-3-1,Bench FighterA1-3-1 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-4-1,Bench FighterA1-4-1 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-5-1,Bench FighterA1-5-1 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-6-1,Bench FighterA1-6-1 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterA1-7-1,Bench FighterA1-7-1 Spawn,StressRoute00,FighterA1,4,1,58
+Bench FighterB1-0-0,Bench FighterB1-0-0 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-1-0,Bench FighterB1-1-0 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-2-0,Bench FighterB1-2-0 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-3-0,Bench FighterB1-3-0 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-4-0,Bench FighterB1-4-0 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-5-0,Bench FighterB1-5-0 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-6-0,Bench FighterB1-6-0 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-7-0,Bench FighterB1-7-0 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-0-1,Bench FighterB1-0-1 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-1-1,Bench FighterB1-1-1 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-2-1,Bench FighterB1-2-1 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-3-1,Bench FighterB1-3-1 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-4-1,Bench FighterB1-4-1 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-5-1,Bench FighterB1-5-1 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-6-1,Bench FighterB1-6-1 Spawn,StressRoute12,FighterB1,5,1,66
+Bench FighterB1-7-1,Bench FighterB1-7-1 Spawn,StressRoute12,FighterB1,5,1,66
+BomberA1,NewSpawnAF,BasicRoute,BomberA1,10,1,8
+StressBomberA1,Stress 00,StressRoute00,BomberA1,10,1,8
+BomberA1 (Big),NewSpawnAF,BasicRoute,BomberA1,9,1,23

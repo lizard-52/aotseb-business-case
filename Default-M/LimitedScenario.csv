@@ -1,0 +1,5 @@
+Command,Subject,Player Number,Start Time,Max Reps,Rep Offset Time,Unit Spawn Rate (the time between units spawned into this squadron once it has materialized (in seconds)),X,Y,z
+SpawnBackgroundObject,Planet,,0,1,1,0,0,-12000,-2300
+SpawnBackgroundObject,StarSphere,,0,1,1,0,0,0,0
+SpawnBackgroundObject,TheSuns,,0,1,1,0,0,0,0
+SpawnSquadron,Just1A1,0,0,1,0,0,,,

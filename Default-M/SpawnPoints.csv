@@ -1,0 +1,62 @@
+Name,Flags,X,Y,Z
+Player 0 Default Spawn,0,6000,6800,-1000
+Player 1 Default Spawn,0,-6000,-6800,-1000
+Origin,0,0,0,0
+Spawn A1,0,-1000,0,0
+Spawn B1,0,800,200,120
+Player 0 Cap Spawn,0,6400,6500,-1600
+Player 1 Cap Spawn,0,-6400,-6500,-1600
+Stress 00,0,6000,6800,-1000
+Stress 01,0,6800,-6000,-1000
+Stress 02,0,-6000,-6800,-1000
+Stress 03,0,-6800,6000,-1000
+Stress 10,0,5000,5800,1000
+Stress 11,0,5800,-5000,1000
+Stress 12,0,-5000,-5800,1000
+Stress 13,0,-5800,5000,1000
+Stress Spawn A1,0,-2000,0,-1500
+Stress Spawn B1,0,2000,0,1500
+NewSpawnA,0,-4000,-4000,-750
+NewSpawnB,0,4000,4000,750
+NewSpawnAF,0,-4000,-4000,750
+NewSpawnBF,0,4000,4000,-750
+Bench CarrierA1-0 Spawn,0,-5000,5000,0
+Bench CarrierA1-1 Spawn,0,5000,5000,0
+Bench CarrierB1-0 Spawn,0,-5000,-5000,0
+Bench CarrierB1-1 Spawn,0,5000,-5000,0
+Bench BomberA1-0 Spawn,0,-5500,4000,0
+Bench BomberA1-1 Spawn,0,5500,4000,0
+Bench BomberB1-0 Spawn,0,-5500,-4000,0
+Bench BomberB1-1 Spawn,0,5500,0,0
+Bench FighterA1-0-0 Spawn,0,-2000,2000,500
+Bench FighterA1-1-0 Spawn,0,-1500,2000,500
+Bench FighterA1-2-0 Spawn,0,-1000,2000,500
+Bench FighterA1-3-0 Spawn,0,-500,2000,500
+Bench FighterA1-4-0 Spawn,0,500,2000,500
+Bench FighterA1-5-0 Spawn,0,1000,2000,500
+Bench FighterA1-6-0 Spawn,0,1500,2000,500
+Bench FighterA1-7-0 Spawn,0,2000,2000,500
+Bench FighterA1-0-1 Spawn,0,-2000,2000,-500
+Bench FighterA1-1-1 Spawn,0,-1500,2000,-500
+Bench FighterA1-2-1 Spawn,0,-1000,2000,-500
+Bench FighterA1-3-1 Spawn,0,-500,2000,-500
+Bench FighterA1-4-1 Spawn,0,500,2000,-500
+Bench FighterA1-5-1 Spawn,0,1000,2000,-500
+Bench FighterA1-6-1 Spawn,0,1500,2000,-500
+Bench FighterA1-7-1 Spawn,0,2000,2000,-500
+Bench FighterB1-0-0 Spawn,0,-2000,-2000,500
+Bench FighterB1-1-0 Spawn,0,-1500,-2000,500
+Bench FighterB1-2-0 Spawn,0,-1000,-2000,500
+Bench FighterB1-3-0 Spawn,0,-500,-2000,500
+Bench FighterB1-4-0 Spawn,0,500,-2000,500
+Bench FighterB1-5-0 Spawn,0,1000,-2000,500
+Bench FighterB1-6-0 Spawn,0,1500,-2000,500
+Bench FighterB1-7-0 Spawn,0,2000,-2000,500
+Bench FighterB1-0-1 Spawn,0,-2000,-2000,-500
+Bench FighterB1-1-1 Spawn,0,-1500,-2000,-500
+Bench FighterB1-2-1 Spawn,0,-1000,-2000,-500
+Bench FighterB1-3-1 Spawn,0,-500,-2000,-500
+Bench FighterB1-4-1 Spawn,0,500,-2000,-500
+Bench FighterB1-5-1 Spawn,0,1000,-2000,-500
+Bench FighterB1-6-1 Spawn,0,1500,-2000,-500
+Bench FighterB1-7-1 Spawn,0,2000,-2000,-500
